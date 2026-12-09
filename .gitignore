@@ -8,3 +8,8 @@ public/uploads/*/*
 !public/uploads/.htaccess
 config.bat
 node_modules
+
+# Local credentials and runtime diagnostics
+!.env.example
+error_log
+*.log
