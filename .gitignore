@@ -13,3 +13,5 @@ node_modules
 !.env.example
 error_log
 *.log
+
+# security: never commit editor auto-run tasks
